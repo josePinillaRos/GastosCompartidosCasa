@@ -1,0 +1,51 @@
+<resources>
+    <!-- App -->
+    <string name="app_name">GastosCompartidosApp</string>
+
+    <!-- Incomes -->
+    <string name="income_jose">Ingreso Jose</string>
+    <string name="income_clara">Ingreso Clara</string>
+    <string name="save_incomes">Guardar ingresos</string>
+
+    <!-- Totals -->
+    <string name="total_spent">Total gastado</string>
+    <string name="should_pay_jose">Debe pagar Jose</string>
+    <string name="should_pay_clara">Debe pagar Clara</string>
+    <string name="paid_jose">Pagado Jose</string>
+    <string name="paid_clara">Pagado Clara</string>
+    <string name="who_owes">Quién debe</string>
+
+    <!-- Expense dialog -->
+    <string name="add_expense">Añadir gasto</string>
+    <string name="delete">Eliminar</string>
+    <string name="desc_hint">Descripción</string>
+    <string name="amount_hint">Importe</string>
+    <string name="payer_hint">Pagador</string>
+    <string name="save">Guardar</string>
+    <string name="cancel">Cancelar</string>
+
+    <!-- Payer names in dialog -->
+    <string name="payer_jose">Jose</string>
+    <string name="payer_clara">Clara</string>
+
+    <!-- Month/Year labels -->
+    <string name="label_month">Mes</string>
+    <string name="label_year">Año</string>
+
+    <!-- Months array -->
+    <string-array name="months_array">
+        <item>Enero</item>
+        <item>Febrero</item>
+        <item>Marzo</item>
+        <item>Abril</item>
+        <item>Mayo</item>
+        <item>Junio</item>
+        <item>Julio</item>
+        <item>Agosto</item>
+        <item>Septiembre</item>
+        <item>Octubre</item>
+        <item>Noviembre</item>
+        <item>Diciembre</item>
+    </string-array>
+</resources>
+

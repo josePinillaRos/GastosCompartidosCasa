@@ -1,0 +1,45 @@
+com.example.gastoscompartidos.app-fragment-1.5.4-0 C:\Users\josep\.gradle\caches\8.10.2\transforms\0ba2a06d4411df1be70d873fa84c93d8\transformed\fragment-1.5.4\res
+com.example.gastoscompartidos.app-jetified-emoji2-views-helper-1.3.0-1 C:\Users\josep\.gradle\caches\8.10.2\transforms\0f393363fcf986233d81922c0362ec69\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.example.gastoscompartidos.app-jetified-lifecycle-viewmodel-release-2 C:\Users\josep\.gradle\caches\8.10.2\transforms\138e11f5b3fa9d1cd222a637e0a82828\transformed\jetified-lifecycle-viewmodel-release\res
+com.example.gastoscompartidos.app-recyclerview-1.3.2-3 C:\Users\josep\.gradle\caches\8.10.2\transforms\15f5f03b017b654dbfd8bccb0e95af4b\transformed\recyclerview-1.3.2\res
+com.example.gastoscompartidos.app-constraintlayout-2.2.0-4 C:\Users\josep\.gradle\caches\8.10.2\transforms\1d8e88ff5ae18eaffb16ad4b18d95a69\transformed\constraintlayout-2.2.0\res
+com.example.gastoscompartidos.app-core-1.13.1-5 C:\Users\josep\.gradle\caches\8.10.2\transforms\20c32cdcd7fdc1c5899bb8d678d0e598\transformed\core-1.13.1\res
+com.example.gastoscompartidos.app-jetified-annotation-experimental-1.4.0-6 C:\Users\josep\.gradle\caches\8.10.2\transforms\25958ef357bc5ecfe37cc58b0b8bf7fd\transformed\jetified-annotation-experimental-1.4.0\res
+com.example.gastoscompartidos.app-jetified-lifecycle-livedata-ktx-2.8.0-7 C:\Users\josep\.gradle\caches\8.10.2\transforms\32de5506a11dc033aee9f84bdbe42dc2\transformed\jetified-lifecycle-livedata-ktx-2.8.0\res
+com.example.gastoscompartidos.app-jetified-lifecycle-viewmodel-ktx-2.8.0-8 C:\Users\josep\.gradle\caches\8.10.2\transforms\3348ee39c385b1c50bc12638f77ab986\transformed\jetified-lifecycle-viewmodel-ktx-2.8.0\res
+com.example.gastoscompartidos.app-jetified-room-ktx-2.6.1-9 C:\Users\josep\.gradle\caches\8.10.2\transforms\38fbf5b17bad10893dabcff4afe7fb17\transformed\jetified-room-ktx-2.6.1\res
+com.example.gastoscompartidos.app-jetified-savedstate-ktx-1.2.1-10 C:\Users\josep\.gradle\caches\8.10.2\transforms\43f9d6bda29f8f88c6f49d78c8dad3c0\transformed\jetified-savedstate-ktx-1.2.1\res
+com.example.gastoscompartidos.app-appcompat-1.7.0-11 C:\Users\josep\.gradle\caches\8.10.2\transforms\4b257f0ca86a9f01b8253361759d2c41\transformed\appcompat-1.7.0\res
+com.example.gastoscompartidos.app-jetified-lifecycle-viewmodel-savedstate-2.8.0-12 C:\Users\josep\.gradle\caches\8.10.2\transforms\4bfa44500d36849a2d3c8742f47f634c\transformed\jetified-lifecycle-viewmodel-savedstate-2.8.0\res
+com.example.gastoscompartidos.app-jetified-emoji2-1.3.0-13 C:\Users\josep\.gradle\caches\8.10.2\transforms\518d6ef3905d7337822cb43584237e0b\transformed\jetified-emoji2-1.3.0\res
+com.example.gastoscompartidos.app-jetified-activity-ktx-1.9.0-14 C:\Users\josep\.gradle\caches\8.10.2\transforms\5b7d0119a7ff705bee1463d10769b8fb\transformed\jetified-activity-ktx-1.9.0\res
+com.example.gastoscompartidos.app-jetified-lifecycle-livedata-core-ktx-2.8.0-15 C:\Users\josep\.gradle\caches\8.10.2\transforms\5cdf188474b442dbdaed4b77c355aa55\transformed\jetified-lifecycle-livedata-core-ktx-2.8.0\res
+com.example.gastoscompartidos.app-sqlite-2.4.0-16 C:\Users\josep\.gradle\caches\8.10.2\transforms\5db120b097824d210c770e2f3caf08a9\transformed\sqlite-2.4.0\res
+com.example.gastoscompartidos.app-coordinatorlayout-1.1.0-17 C:\Users\josep\.gradle\caches\8.10.2\transforms\6bd472de109d2fadba5a540fdc688519\transformed\coordinatorlayout-1.1.0\res
+com.example.gastoscompartidos.app-jetified-lifecycle-runtime-ktx-release-18 C:\Users\josep\.gradle\caches\8.10.2\transforms\6ec3d2d6b1dad5da9f478a9b5ce8a805\transformed\jetified-lifecycle-runtime-ktx-release\res
+com.example.gastoscompartidos.app-lifecycle-livedata-2.8.0-19 C:\Users\josep\.gradle\caches\8.10.2\transforms\6ed3d7dc77912f2b091944f7a6aa7f06\transformed\lifecycle-livedata-2.8.0\res
+com.example.gastoscompartidos.app-jetified-appcompat-resources-1.7.0-20 C:\Users\josep\.gradle\caches\8.10.2\transforms\73c6ef787b5172e9a4237b716c82216a\transformed\jetified-appcompat-resources-1.7.0\res
+com.example.gastoscompartidos.app-jetified-profileinstaller-1.4.0-21 C:\Users\josep\.gradle\caches\8.10.2\transforms\8517ca81f4e5770e610d0d4582cf2f5b\transformed\jetified-profileinstaller-1.4.0\res
+com.example.gastoscompartidos.app-jetified-core-ktx-1.13.1-22 C:\Users\josep\.gradle\caches\8.10.2\transforms\8b5dec86ba2b30cae0c6da962cad6e41\transformed\jetified-core-ktx-1.13.1\res
+com.example.gastoscompartidos.app-jetified-activity-1.9.0-23 C:\Users\josep\.gradle\caches\8.10.2\transforms\8e1e8841f21c1b1fa1774d4ac173b3f6\transformed\jetified-activity-1.9.0\res
+com.example.gastoscompartidos.app-sqlite-framework-2.4.0-24 C:\Users\josep\.gradle\caches\8.10.2\transforms\8edbd4ae090a1ef1d97cbbc05f98fee7\transformed\sqlite-framework-2.4.0\res
+com.example.gastoscompartidos.app-jetified-viewpager2-1.1.0-beta02-25 C:\Users\josep\.gradle\caches\8.10.2\transforms\8fdc75d067e4c8ac9f844fd6091602f6\transformed\jetified-viewpager2-1.1.0-beta02\res
+com.example.gastoscompartidos.app-jetified-customview-poolingcontainer-1.0.0-26 C:\Users\josep\.gradle\caches\8.10.2\transforms\92a7cd1a6dcc12f6bc13fce701116131\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.example.gastoscompartidos.app-jetified-startup-runtime-1.1.1-27 C:\Users\josep\.gradle\caches\8.10.2\transforms\961ebeaaaedee8fbc160a2b6ad8ce312\transformed\jetified-startup-runtime-1.1.1\res
+com.example.gastoscompartidos.app-jetified-lifecycle-runtime-release-28 C:\Users\josep\.gradle\caches\8.10.2\transforms\9a4230112a3b9963c30d5270586fe41c\transformed\jetified-lifecycle-runtime-release\res
+com.example.gastoscompartidos.app-core-runtime-2.2.0-29 C:\Users\josep\.gradle\caches\8.10.2\transforms\a9a44d44e6bacef625ed369af4a752bb\transformed\core-runtime-2.2.0\res
+com.example.gastoscompartidos.app-lifecycle-livedata-core-2.8.0-30 C:\Users\josep\.gradle\caches\8.10.2\transforms\abc09118903ee2ea6f3dfd08066fa4b7\transformed\lifecycle-livedata-core-2.8.0\res
+com.example.gastoscompartidos.app-jetified-lifecycle-process-2.8.0-31 C:\Users\josep\.gradle\caches\8.10.2\transforms\ae83532ab415180569db27f7e2f1fe3a\transformed\jetified-lifecycle-process-2.8.0\res
+com.example.gastoscompartidos.app-transition-1.5.0-32 C:\Users\josep\.gradle\caches\8.10.2\transforms\b0b653642c3aac218e734f15ad045528\transformed\transition-1.5.0\res
+com.example.gastoscompartidos.app-room-runtime-2.6.1-33 C:\Users\josep\.gradle\caches\8.10.2\transforms\b1d14c7637e5a5bbbb65dc892d8d96b6\transformed\room-runtime-2.6.1\res
+com.example.gastoscompartidos.app-material-1.12.0-34 C:\Users\josep\.gradle\caches\8.10.2\transforms\b8a45fdfa67eea0e1f2190fc841cb36d\transformed\material-1.12.0\res
+com.example.gastoscompartidos.app-drawerlayout-1.1.1-35 C:\Users\josep\.gradle\caches\8.10.2\transforms\cd07f4e96c77e0be955dae6580dc9267\transformed\drawerlayout-1.1.1\res
+com.example.gastoscompartidos.app-cardview-1.0.0-36 C:\Users\josep\.gradle\caches\8.10.2\transforms\d0dcfa1a7a5b58d62af34829c7783ea1\transformed\cardview-1.0.0\res
+com.example.gastoscompartidos.app-jetified-savedstate-1.2.1-37 C:\Users\josep\.gradle\caches\8.10.2\transforms\f80d90aa9abb0961e5135024240dc46d\transformed\jetified-savedstate-1.2.1\res
+com.example.gastoscompartidos.app-pngs-38 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\build\generated\res\pngs\debug
+com.example.gastoscompartidos.app-resValues-39 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\build\generated\res\resValues\debug
+com.example.gastoscompartidos.app-packageDebugResources-40 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.gastoscompartidos.app-packageDebugResources-41 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.gastoscompartidos.app-merged_res-42 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\build\intermediates\merged_res\debug
+com.example.gastoscompartidos.app-debug-43 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\src\debug\res
+com.example.gastoscompartidos.app-main-44 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\src\main\res
