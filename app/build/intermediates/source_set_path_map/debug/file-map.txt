@@ -36,10 +36,10 @@ com.example.gastoscompartidos.app-material-1.12.0-34 C:\Users\josep\.gradle\cach
 com.example.gastoscompartidos.app-drawerlayout-1.1.1-35 C:\Users\josep\.gradle\caches\8.10.2\transforms\cd07f4e96c77e0be955dae6580dc9267\transformed\drawerlayout-1.1.1\res
 com.example.gastoscompartidos.app-cardview-1.0.0-36 C:\Users\josep\.gradle\caches\8.10.2\transforms\d0dcfa1a7a5b58d62af34829c7783ea1\transformed\cardview-1.0.0\res
 com.example.gastoscompartidos.app-jetified-savedstate-1.2.1-37 C:\Users\josep\.gradle\caches\8.10.2\transforms\f80d90aa9abb0961e5135024240dc46d\transformed\jetified-savedstate-1.2.1\res
-com.example.gastoscompartidos.app-pngs-38 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\build\generated\res\pngs\debug
-com.example.gastoscompartidos.app-resValues-39 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\build\generated\res\resValues\debug
-com.example.gastoscompartidos.app-packageDebugResources-40 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.example.gastoscompartidos.app-packageDebugResources-41 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.example.gastoscompartidos.app-merged_res-42 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\build\intermediates\merged_res\debug
-com.example.gastoscompartidos.app-debug-43 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\src\debug\res
-com.example.gastoscompartidos.app-main-44 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\src\main\res
+com.example.gastoscompartidos.app-pngs-38 C:\dev\GastosCompartidos\app\build\generated\res\pngs\debug
+com.example.gastoscompartidos.app-resValues-39 C:\dev\GastosCompartidos\app\build\generated\res\resValues\debug
+com.example.gastoscompartidos.app-packageDebugResources-40 C:\dev\GastosCompartidos\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.gastoscompartidos.app-packageDebugResources-41 C:\dev\GastosCompartidos\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.gastoscompartidos.app-merged_res-42 C:\dev\GastosCompartidos\app\build\intermediates\merged_res\debug
+com.example.gastoscompartidos.app-debug-43 C:\dev\GastosCompartidos\app\src\debug\res
+com.example.gastoscompartidos.app-main-44 C:\dev\GastosCompartidos\app\src\main\res

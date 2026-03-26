@@ -1,5 +1,5 @@
 com.example.gastoscompartidos.test.app-jetified-core-1.6.1-0 C:\Users\josep\.gradle\caches\8.10.2\transforms\2f751bf9fdeebc11273e2bcdc97a1e99\transformed\jetified-core-1.6.1\res
-com.example.gastoscompartidos.test.app-androidTest-1 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\build\generated\res\resValues\androidTest\debug
-com.example.gastoscompartidos.test.app-mergeDebugAndroidTestResources-2 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
-com.example.gastoscompartidos.test.app-mergeDebugAndroidTestResources-3 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
-com.example.gastoscompartidos.test.app-merged_res-4 C:\Users\josep\Downloads\GastosCompartidosApp (1)\app\build\intermediates\merged_res\debugAndroidTest
+com.example.gastoscompartidos.test.app-androidTest-1 C:\dev\GastosCompartidos\app\build\generated\res\resValues\androidTest\debug
+com.example.gastoscompartidos.test.app-mergeDebugAndroidTestResources-2 C:\dev\GastosCompartidos\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.gastoscompartidos.test.app-mergeDebugAndroidTestResources-3 C:\dev\GastosCompartidos\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.gastoscompartidos.test.app-merged_res-4 C:\dev\GastosCompartidos\app\build\intermediates\merged_res\debugAndroidTest

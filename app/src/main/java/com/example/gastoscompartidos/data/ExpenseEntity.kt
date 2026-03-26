@@ -8,8 +8,8 @@ data class ExpenseEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
     val description: String,
     val amount: Double,
-    val payer: String, // "Jose" or "Clara"
-    val month: Int,    // 1 = Enero, 2 = Febrero, ...
-    val year: Int      // Año de la cuenta
+    val category: String = "Sin categoria",
+    val payer: String,
+    val month: Int,
+    val year: Int
 )
-

@@ -1,8 +1,16 @@
 <resources>
-    <color name="purple_200">#BB86FC</color>
-    <color name="purple_500">#6200EE</color>
-    <color name="purple_700">#3700B3</color>
-    <color name="teal_200">#03DAC5</color>
+    <color name="accent_primary">#1F6F5F</color>
+    <color name="accent_secondary">#D8EEE8</color>
+    <color name="app_background">#F4F6F3</color>
+    <color name="surface_primary">#FFFFFFFF</color>
+    <color name="surface_secondary">#EEF5F1</color>
+    <color name="input_background">#FAFCFA</color>
+    <color name="card_stroke">#D8E1DB</color>
+    <color name="text_primary">#17211D</color>
+    <color name="text_secondary">#61706A</color>
+    <color name="delete_tint">#A54C4C</color>
+    <color name="delete_background">#F8ECEC</color>
+    <color name="expense_bar">#8EC5B8</color>
     <color name="black">#000000</color>
     <color name="white">#FFFFFF</color>
 </resources>

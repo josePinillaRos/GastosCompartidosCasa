@@ -45,7 +45,7 @@ public final class ExpenseDao_Impl implements ExpenseDao {
       @Override
       @NonNull
       protected String createQuery() {
-        return "INSERT OR ABORT INTO `expenses` (`id`,`description`,`amount`,`payer`,`month`,`year`) VALUES (nullif(?, 0),?,?,?,?,?)";
+        return "INSERT OR ABORT INTO `expenses` (`id`,`description`,`amount`,`category`,`payer`,`month`,`year`) VALUES (nullif(?, 0),?,?,?,?,?,?)";
       }
 
       @Override
@@ -58,13 +58,18 @@ public final class ExpenseDao_Impl implements ExpenseDao {
           statement.bindString(2, entity.getDescription());
         }
         statement.bindDouble(3, entity.getAmount());
-        if (entity.getPayer() == null) {
+        if (entity.getCategory() == null) {
           statement.bindNull(4);
         } else {
-          statement.bindString(4, entity.getPayer());
+          statement.bindString(4, entity.getCategory());
         }
-        statement.bindLong(5, entity.getMonth());
-        statement.bindLong(6, entity.getYear());
+        if (entity.getPayer() == null) {
+          statement.bindNull(5);
+        } else {
+          statement.bindString(5, entity.getPayer());
+        }
+        statement.bindLong(6, entity.getMonth());
+        statement.bindLong(7, entity.getYear());
       }
     };
     this.__deletionAdapterOfExpenseEntity = new EntityDeletionOrUpdateAdapter<ExpenseEntity>(__db) {
@@ -168,6 +173,7 @@ public final class ExpenseDao_Impl implements ExpenseDao {
           final int _cursorIndexOfId = CursorUtil.getColumnIndexOrThrow(_cursor, "id");
           final int _cursorIndexOfDescription = CursorUtil.getColumnIndexOrThrow(_cursor, "description");
           final int _cursorIndexOfAmount = CursorUtil.getColumnIndexOrThrow(_cursor, "amount");
+          final int _cursorIndexOfCategory = CursorUtil.getColumnIndexOrThrow(_cursor, "category");
           final int _cursorIndexOfPayer = CursorUtil.getColumnIndexOrThrow(_cursor, "payer");
           final int _cursorIndexOfMonth = CursorUtil.getColumnIndexOrThrow(_cursor, "month");
           final int _cursorIndexOfYear = CursorUtil.getColumnIndexOrThrow(_cursor, "year");
@@ -184,6 +190,12 @@ public final class ExpenseDao_Impl implements ExpenseDao {
             }
             final double _tmpAmount;
             _tmpAmount = _cursor.getDouble(_cursorIndexOfAmount);
+            final String _tmpCategory;
+            if (_cursor.isNull(_cursorIndexOfCategory)) {
+              _tmpCategory = null;
+            } else {
+              _tmpCategory = _cursor.getString(_cursorIndexOfCategory);
+            }
             final String _tmpPayer;
             if (_cursor.isNull(_cursorIndexOfPayer)) {
               _tmpPayer = null;
@@ -194,7 +206,7 @@ public final class ExpenseDao_Impl implements ExpenseDao {
             _tmpMonth = _cursor.getInt(_cursorIndexOfMonth);
             final int _tmpYear;
             _tmpYear = _cursor.getInt(_cursorIndexOfYear);
-            _item = new ExpenseEntity(_tmpId,_tmpDescription,_tmpAmount,_tmpPayer,_tmpMonth,_tmpYear);
+            _item = new ExpenseEntity(_tmpId,_tmpDescription,_tmpAmount,_tmpCategory,_tmpPayer,_tmpMonth,_tmpYear);
             _result.add(_item);
           }
           return _result;

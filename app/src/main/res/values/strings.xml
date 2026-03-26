@@ -1,38 +1,44 @@
 <resources>
-    <!-- App -->
     <string name="app_name">GastosCompartidosApp</string>
+    <string name="app_home_title">Gastos compartidos</string>
+    <string name="app_home_subtitle">Control mensual simple, claro y compartido.</string>
+    <string name="period_section_title">Periodo</string>
+    <string name="income_section_title">Ingresos del mes</string>
+    <string name="summary_section_title">Resumen global</string>
+    <string name="expenses_section_title">Gastos registrados</string>
 
-    <!-- Incomes -->
     <string name="income_jose">Ingreso Jose</string>
     <string name="income_clara">Ingreso Clara</string>
     <string name="save_incomes">Guardar ingresos</string>
+    <string name="save_incomes_cta">Guardar ingresos del periodo</string>
 
-    <!-- Totals -->
     <string name="total_spent">Total gastado</string>
     <string name="should_pay_jose">Debe pagar Jose</string>
     <string name="should_pay_clara">Debe pagar Clara</string>
     <string name="paid_jose">Pagado Jose</string>
     <string name="paid_clara">Pagado Clara</string>
-    <string name="who_owes">Quién debe</string>
+    <string name="who_owes">Quien debe</string>
+    <string name="category_breakdown_title">Desglose por categoria</string>
 
-    <!-- Expense dialog -->
-    <string name="add_expense">Añadir gasto</string>
+    <string name="add_expense">Anadir gasto</string>
+    <string name="add_expense_subtitle">Registra importe, categoria y quien lo ha pagado.</string>
     <string name="delete">Eliminar</string>
-    <string name="desc_hint">Descripción</string>
+    <string name="confirm_delete_expense">Eliminar gasto?</string>
+    <string name="desc_hint">Descripcion</string>
     <string name="amount_hint">Importe</string>
+    <string name="category_hint">Categoria</string>
     <string name="payer_hint">Pagador</string>
     <string name="save">Guardar</string>
     <string name="cancel">Cancelar</string>
+    <string name="error_description_required">Introduce una descripcion</string>
+    <string name="error_amount_required">Introduce un importe valido</string>
 
-    <!-- Payer names in dialog -->
     <string name="payer_jose">Jose</string>
     <string name="payer_clara">Clara</string>
 
-    <!-- Month/Year labels -->
     <string name="label_month">Mes</string>
-    <string name="label_year">Año</string>
+    <string name="label_year">Ano</string>
 
-    <!-- Months array -->
     <string-array name="months_array">
         <item>Enero</item>
         <item>Febrero</item>
@@ -47,5 +53,18 @@
         <item>Noviembre</item>
         <item>Diciembre</item>
     </string-array>
-</resources>
 
+    <string-array name="expense_categories">
+        <item>Sin categoria</item>
+        <item>Alquiler</item>
+        <item>Comida</item>
+        <item>Luz</item>
+        <item>Agua</item>
+        <item>Internet</item>
+        <item>Transporte</item>
+        <item>Ocio</item>
+        <item>Salud</item>
+        <item>Hogar</item>
+        <item>Otros</item>
+    </string-array>
+</resources>

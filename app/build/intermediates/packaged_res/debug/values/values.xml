@@ -1,5 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string-array name="expense_categories">
+        <item>Sin categoria</item>
+        <item>Alquiler</item>
+        <item>Comida</item>
+        <item>Luz</item>
+        <item>Agua</item>
+        <item>Internet</item>
+        <item>Transporte</item>
+        <item>Ocio</item>
+        <item>Salud</item>
+        <item>Hogar</item>
+        <item>Otros</item>
+    </string-array>
     <string-array name="months_array">
         <item>Enero</item>
         <item>Febrero</item>
@@ -14,39 +27,66 @@
         <item>Noviembre</item>
         <item>Diciembre</item>
     </string-array>
+    <color name="accent_primary">#1F6F5F</color>
+    <color name="accent_secondary">#D8EEE8</color>
+    <color name="app_background">#F4F6F3</color>
     <color name="black">#000000</color>
-    <color name="purple_200">#BB86FC</color>
-    <color name="purple_500">#6200EE</color>
-    <color name="purple_700">#3700B3</color>
-    <color name="teal_200">#03DAC5</color>
+    <color name="card_stroke">#D8E1DB</color>
+    <color name="delete_background">#F8ECEC</color>
+    <color name="delete_tint">#A54C4C</color>
+    <color name="expense_bar">#8EC5B8</color>
+    <color name="input_background">#FAFCFA</color>
+    <color name="surface_primary">#FFFFFFFF</color>
+    <color name="surface_secondary">#EEF5F1</color>
+    <color name="text_primary">#17211D</color>
+    <color name="text_secondary">#61706A</color>
     <color name="white">#FFFFFF</color>
-    <string name="add_expense">Añadir gasto</string>
+    <string name="add_expense">Anadir gasto</string>
+    <string name="add_expense_subtitle">Registra importe, categoria y quien lo ha pagado.</string>
     <string name="amount_hint">Importe</string>
+    <string name="app_home_subtitle">Control mensual simple, claro y compartido.</string>
+    <string name="app_home_title">Gastos compartidos</string>
     <string name="app_name">GastosCompartidosApp</string>
     <string name="cancel">Cancelar</string>
+    <string name="category_breakdown_title">Desglose por categoria</string>
+    <string name="category_hint">Categoria</string>
+    <string name="confirm_delete_expense">Eliminar gasto?</string>
     <string name="delete">Eliminar</string>
-    <string name="desc_hint">Descripción</string>
+    <string name="desc_hint">Descripcion</string>
+    <string name="error_amount_required">Introduce un importe valido</string>
+    <string name="error_description_required">Introduce una descripcion</string>
+    <string name="expenses_section_title">Gastos registrados</string>
     <string name="income_clara">Ingreso Clara</string>
     <string name="income_jose">Ingreso Jose</string>
+    <string name="income_section_title">Ingresos del mes</string>
     <string name="label_month">Mes</string>
-    <string name="label_year">Año</string>
+    <string name="label_year">Ano</string>
     <string name="paid_clara">Pagado Clara</string>
     <string name="paid_jose">Pagado Jose</string>
     <string name="payer_clara">Clara</string>
     <string name="payer_hint">Pagador</string>
     <string name="payer_jose">Jose</string>
+    <string name="period_section_title">Periodo</string>
     <string name="save">Guardar</string>
     <string name="save_incomes">Guardar ingresos</string>
+    <string name="save_incomes_cta">Guardar ingresos del periodo</string>
     <string name="should_pay_clara">Debe pagar Clara</string>
     <string name="should_pay_jose">Debe pagar Jose</string>
+    <string name="summary_section_title">Resumen global</string>
     <string name="total_spent">Total gastado</string>
-    <string name="who_owes">Quién debe</string>
+    <string name="who_owes">Quien debe</string>
     <style name="Theme.GastosCompartidosApp" parent="Theme.Material3.DayNight.NoActionBar">
-        
-        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimary">@color/accent_primary</item>
         <item name="colorOnPrimary">@color/white</item>
-
-        
-        <item name="android:statusBarColor">@color/purple_700</item>
+        <item name="colorPrimaryContainer">@color/accent_secondary</item>
+        <item name="colorOnPrimaryContainer">@color/text_primary</item>
+        <item name="colorSecondary">@color/accent_primary</item>
+        <item name="colorSurface">@color/surface_primary</item>
+        <item name="backgroundColor">@color/app_background</item>
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="android:statusBarColor">@color/app_background</item>
+        <item name="android:navigationBarColor">@color/app_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
     </style>
 </resources>

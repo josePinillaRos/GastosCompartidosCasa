@@ -1,13 +1,18 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
 
-    <!-- Activamos Material 3 -->
     <style name="Theme.GastosCompartidosApp" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Colores del tema -->
-        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimary">@color/accent_primary</item>
         <item name="colorOnPrimary">@color/white</item>
-
-        <!-- Opcional: status bar -->
-        <item name="android:statusBarColor">@color/purple_700</item>
+        <item name="colorPrimaryContainer">@color/accent_secondary</item>
+        <item name="colorOnPrimaryContainer">@color/text_primary</item>
+        <item name="colorSecondary">@color/accent_primary</item>
+        <item name="colorSurface">@color/surface_primary</item>
+        <item name="backgroundColor">@color/app_background</item>
+        <item name="android:windowBackground">@color/app_background</item>
+        <item name="android:statusBarColor">@color/app_background</item>
+        <item name="android:navigationBarColor">@color/app_background</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
     </style>
 
 </resources>
